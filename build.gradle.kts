@@ -1,6 +1,6 @@
 val ktorVersion = "3.6.2"
 val kafkaClientVersion = "4.4.0"
-val kotlinVersion = "2.4.10" // CodeQL støtter ikke enda kotlin > 2.4.10
+val kotlinVersion = "2.4.21" // CodeQL støtter ikke enda kotlin > 2.4.10
 val logbackVersion = "1.6.8"
 val logstashLogbackEncoderVersion = "9.0"
 val nimbusJoseJwtVersion = "10.11"
@@ -13,8 +13,8 @@ val valkeyVersion = "5.5.0"
 val yawkLz4JavaVersion = "1.15.0"
 
 plugins {
-    kotlin("jvm") version "2.4.10"
-    kotlin("plugin.serialization") version "2.4.10"
+    kotlin("jvm") version "2.4.21"
+    kotlin("plugin.serialization") version "2.4.21"
     id("application")
 }
 
@@ -80,7 +80,7 @@ dependencies {
 
     testImplementation("org.wiremock:wiremock-standalone:3.13.2")
     // Mock-oauth2-server
-    testImplementation("no.nav.security:mock-oauth2-server:6.1.5")
+    testImplementation("no.nav.security:mock-oauth2-server:7.0.2")
 
     constraints {
         implementation("org.xerial.snappy:snappy-java") {
