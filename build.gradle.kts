@@ -1,20 +1,20 @@
-val ktorVersion = "3.6.2"
+val ktorVersion = "3.6.3"
 val kafkaClientVersion = "4.4.0"
-val kotlinVersion = "2.4.10" // CodeQL støtter ikke enda kotlin > 2.4.10
-val logbackVersion = "1.6.8"
+val kotlinVersion = "2.5.0" // CodeQL støtter ikke enda kotlin > 2.4.10
+val logbackVersion = "1.6.10"
 val logstashLogbackEncoderVersion = "9.0"
-val nimbusJoseJwtVersion = "10.11"
+val nimbusJoseJwtVersion = "10.11.1"
 val opentelemetryLogbackMdcVersion = "2.34.0-alpha"
-val prometheusVersion = "1.18.0"
-val kotestVersion = "6.2.7"
+val prometheusVersion = "1.18.1"
+val kotestVersion = "6.3.0"
 val testcontainersVersion = "2.0.5"
-val mockServerVersion = "2.52.3"
+val mockServerVersion = "2.52.4"
 val valkeyVersion = "5.5.0"
-val yawkLz4JavaVersion = "1.15.0"
+val yawkLz4JavaVersion = "1.16.0"
 
 plugins {
-    kotlin("jvm") version "2.4.10"
-    kotlin("plugin.serialization") version "2.4.10"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     id("application")
 }
 
@@ -44,7 +44,7 @@ dependencies {
     implementation("io.ktor:ktor-client-auth:$ktorVersion")
     implementation("io.ktor:ktor-client-content-negotiation-jvm:$ktorVersion")
     implementation("io.ktor:ktor-client-jackson-jvm:$ktorVersion")
-    implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.8.0-0.6.x-compat")
+    implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.9.0-0.6.x-compat")
 
     // Kafka
     implementation("at.yawk.lz4:lz4-java:$yawkLz4JavaVersion")
@@ -78,9 +78,9 @@ dependencies {
     testImplementation("software.xdev.mockserver:testcontainers:$mockServerVersion")
     testImplementation("software.xdev.mockserver:client:$mockServerVersion")
 
-    testImplementation("org.wiremock:wiremock-standalone:3.13.2")
+    testImplementation("org.wiremock:wiremock-standalone:3.13.3")
     // Mock-oauth2-server
-    testImplementation("no.nav.security:mock-oauth2-server:6.1.5")
+    testImplementation("no.nav.security:mock-oauth2-server:8.1.0")
 
     constraints {
         implementation("org.xerial.snappy:snappy-java") {
